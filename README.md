@@ -8,7 +8,7 @@ you add them.
 - **Download** the newest version from
   [Releases](https://github.com/blindauer1/macTickr_public/releases/latest)
   or from [mactickr.com](https://mactickr.com/download/).
-- **Requires** macOS 14 Sonoma or later, on Apple silicon or Intel.
+- **Requires** macOS 15 Sequoia or later, on Apple silicon or Intel.
 - **Help:** the [user guide](https://mactickr.com/docs/), or email
   support@mactickr.com.
 
